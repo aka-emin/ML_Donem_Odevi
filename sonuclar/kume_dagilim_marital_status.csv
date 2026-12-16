@@ -1,0 +1,4 @@
+cluster,Divorced,Married-AF-spouse,Married-civ-spouse,Married-spouse-absent,Never-married,Separated,Widowed
+0,0.1398,0.0008,0.4299,0.0135,0.3517,0.033,0.0315
+1,0.1122,0.0009,0.6183,0.0096,0.2138,0.0188,0.0263
+2,0.1075,0.0007,0.6661,0.0082,0.1668,0.0209,0.0298

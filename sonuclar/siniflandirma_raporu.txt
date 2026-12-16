@@ -1,0 +1,10 @@
+Secilen model (CV F1 macro): ANN (MLP)
+
+              precision    recall  f1-score   support
+
+       <=50K     0.8790    0.9299    0.9037      7431
+        >50K     0.7269    0.5932    0.6533      2338
+
+    accuracy                         0.8493      9769
+   macro avg     0.8030    0.7616    0.7785      9769
+weighted avg     0.8426    0.8493    0.8438      9769

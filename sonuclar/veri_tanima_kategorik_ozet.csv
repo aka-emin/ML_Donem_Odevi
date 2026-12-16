@@ -1,0 +1,9 @@
+,count,unique,top,freq
+workclass,46043,8,Private,33906
+marital-status,48842,7,Married-civ-spouse,22379
+occupation,46033,14,Prof-specialty,6172
+relationship,48842,6,Husband,19716
+race,48842,5,White,41762
+sex,48842,2,Male,32650
+native-country,47985,41,United-States,43832
+class,48842,2,<=50K,37155
